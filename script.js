@@ -6,7 +6,7 @@
 // 1. Config -------------------------------------------------------------------
 const CONFIG = {
   whatsapp: "6289660481186", // country code first, no "+" or spaces
-  email: "domain@example.com",
+  email: "arflowco@gmail.com",
   maxLoadWait: 20000, // ms: the page opens anyway if a video fails or is slow
   fullscreenButtonVisibleMs: 3000, // touch: how long the button stays after a tap
 };
