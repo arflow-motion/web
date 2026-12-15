@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>arflow.co | Motion Designer for SaaS &amp; Products</title>
+    <meta
+      name="description"
+      content="SaaS explainers and motion ads that make your product instantly clear."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Failsafe: never keep the page locked if scripts fail -->
+    <script>
+      setTimeout(function () {
+        document.documentElement.classList.add("is-loaded");
+      }, 25000);
+    </script>
+    <noscript
+      ><style>
+        .loader {
+          display: none;
+        }
+        html,
+        body {
+          overflow: auto !important;
+        }
+      </style></noscript
+    >
+  </head>
+  <body>
+    <div class="loader" role="status" aria-live="polite">
+      <div class="loader__logo display">arflow<span>.</span>co</div>
+      <div class="loader__bar">
+        <i class="loader__fill" id="loaderFill"></i>
+      </div>
+      <div class="loader__text" id="loaderText">Loading 0%</div>
+    </div>
+    <div class="page">
+      <div class="topbar">
+        <div class="container nav">
+          <span class="logo display">arflow<span>.</span>co</span>
+          <nav class="nav__links" aria-label="Main">
+            <a class="nav__link" href="#services">Services</a>
+            <a class="nav__link" href="#work">Work</a>
+            <a class="nav__link" href="#process">Process</a>
+            <a class="nav__link" href="#pricing">Pricing</a>
+            <a class="nav__link" href="#faq">FAQ</a>
+            <a class="btn btn--primary nav__cta" href="#contact"
+              >Start a project</a
+            >
+          </nav>
+        </div>
+      </div>
+      <header>
+        <div class="container section hero">
+          <div class="hero__copy">
+            <span class="eyebrow eyebrow--flush"
+              >MOTION DESIGNER · SAAS &amp; PRODUCT</span
+            >
+            <h1>
+              Motion that makes your product
+              <span class="accent">instantly clear.</span>
+            </h1>
+            <p class="hero__lead">
+              I create SaaS explainers and motion ads that explain complex
+              features in seconds, so potential users understand, get
+              interested, and find it easier to take the next step.
+            </p>
+          </div>
+          <div class="hero__media">
+            <div class="media hero__reel" data-video="video/showreel.mp4"></div>
+            <div class="hero__tags">
+              <span class="pill">SaaS Explainer</span
+              ><span class="pill">Motion Ads</span
+              ><span class="pill">Product Launch</span>
+            </div>
+          </div>
+          <div class="hero__actions">
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#work">View selected work</a>
+              <a class="btn btn--outline" href="#contact" data-whatsapp
+                >Chat on WhatsApp</a
+              >
+            </div>
+            <span class="meta"
+              >Open for new projects · Reply within 24 hours</span
+            >
+          </div>
+        </div>
+      </header>
+      <main>
+        <section class="container section" id="services">
+          <span class="eyebrow">SERVICES</span>
+          <h2 class="section__title">What I can make for you.</h2>
+          <div class="services">
+            <article
+              class="service-card service-card--explainer"
+              data-video="video/karya-1.mp4"
+            >
+              <div class="media__placeholder" aria-hidden="true">
+                <div class="shape shape--ring"></div>
+                <div class="shape shape--dot"></div>
+                <div class="shape shape--glass glass"></div>
+              </div>
+              <div class="service-card__top">
+                <span class="service-card__badge">01</span>
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">
+                  SaaS &amp; Product Explainers
+                </h3>
+                <p class="service-card__text">
+                  Turn complex software into a clear story that’s a pleasure to
+                  watch.
+                </p>
+              </div>
+            </article>
+            <article
+              class="service-card service-card--ads"
+              data-video="video/karya-2.mp4"
+            >
+              <div class="media__placeholder" aria-hidden="true">
+                <div class="shape shape--disc"></div>
+                <div class="shape shape--glass glass"></div>
+              </div>
+              <div class="service-card__top">
+                <span class="service-card__badge">02</span>
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">Motion Ads</h3>
+                <p class="service-card__text">
+                  Short, product-focused motion for launches, campaigns, and
+                  social.
+                </p>
+              </div>
+            </article>
+            <article
+              class="service-card service-card--ui"
+              data-video="video/karya-3.mp4"
+            >
+              <div class="media__placeholder" aria-hidden="true">
+                <div class="shape shape--orb"></div>
+                <div class="shape shape--glass glass"></div>
+              </div>
+              <div class="service-card__top">
+                <span class="service-card__badge">03</span>
+              </div>
+              <div class="service-card__body">
+                <h3 class="service-card__title">UI &amp; Product Motion</h3>
+                <p class="service-card__text">
+                  Bring interfaces, workflows, and product interactions to life.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="container section" id="work">
+          <span class="eyebrow">SELECTED WORK</span>
+          <h2 class="section__title">Some of my work.</h2>
+          <div class="works">
+            <figure class="work work--main">
+              <div
+                class="media work__media"
+                data-video="video/karya-1.mp4"
+              ></div>
+              <figcaption class="work__caption">
+                Claude · UI Animation
+              </figcaption>
+              <!-- <span class="meta"
+                >Concept project · [1 sentence about what you made]</span
+              > -->
+            </figure>
+            <figure class="work">
+              <div
+                class="media work__media"
+                data-video="video/karya-2.mp4"
+              ></div>
+              <figcaption class="work__caption">
+                ThinkCapital · PropFirm · Motion Ad
+              </figcaption>
+            </figure>
+            <figure class="work">
+              <div
+                class="media work__media"
+                data-video="video/karya-3.mp4"
+              ></div>
+              <figcaption class="work__caption">
+                Notion · SaaS Explainer
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section class="container section split" id="process">
+          <div class="split__intro split__intro--sticky">
+            <span class="eyebrow eyebrow--flush">HOW IT WORKS</span>
+            <h2>From brief to final files.</h2>
+            <p class="lead">
+              A clear flow at every stage, with no surprises at the end.
+            </p>
+            <span class="pill pill--accent">Estimated timeline: 1–3 weeks</span>
+          </div>
+          <ol class="timeline">
+            <li class="timeline__step">
+              <span class="timeline__dot">1</span>
+              <h3 class="timeline__title">Brief &amp; Research</h3>
+              <p class="timeline__text">
+                I learn how your SaaS works: the product, the user flow, and who
+                will be watching. From there we define the video’s goal, key
+                message, and fitting style references.
+              </p>
+              <div class="output">
+                <b>OUTPUT</b
+                ><span>Written brief, video goal, and reference list</span>
+              </div>
+            </li>
+            <li class="timeline__step">
+              <span class="timeline__dot">2</span>
+              <h3 class="timeline__title">Script &amp; Storyboard</h3>
+              <p class="timeline__text">
+                I write a concise, easy-to-follow script, then storyboard it
+                scene by scene so the story is clear before animation starts.
+              </p>
+              <div class="output">
+                <b>OUTPUT</b
+                ><span>Final script and scene-by-scene storyboard</span>
+              </div>
+            </li>
+            <li class="timeline__step">
+              <span class="timeline__dot">3</span>
+              <h3 class="timeline__title">Style Frame</h3>
+              <p class="timeline__text">
+                We set the final look: color, typography, and motion style. You
+                review the visual direction through a few key frames before full
+                animation begins.
+              </p>
+              <div class="output">
+                <b>OUTPUT</b><span>2–3 style frames as visual direction</span>
+              </div>
+            </li>
+            <li class="timeline__step">
+              <span class="timeline__dot">4</span>
+              <h3 class="timeline__title">Animation &amp; Sound</h3>
+              <p class="timeline__text">
+                I produce the animation, sound design, and music, sharing staged
+                previews so you can give feedback before finalizing.
+              </p>
+              <div class="output">
+                <b>OUTPUT</b><span>Staged animation previews with sound</span>
+              </div>
+            </li>
+            <li class="timeline__step">
+              <span class="timeline__dot">5</span>
+              <h3 class="timeline__title">Revisions &amp; Delivery</h3>
+              <p class="timeline__text">
+                Revisions per your package to polish the details, then final
+                files delivered ready for your website, ads, and social media.
+              </p>
+              <div class="output">
+                <b>OUTPUT</b
+                ><span>Final MP4 files in every ratio you need</span>
+              </div>
+            </li>
+          </ol>
+        </section>
+        <section class="container section" id="pricing">
+          <span class="eyebrow">PRICING</span>
+          <h2 class="section__title section__title--tight">
+            Clear, transparent packages.
+          </h2>
+          <p class="lead pricing__lead">
+            Final price depends on project complexity and length.
+          </p>
+          <div class="plans">
+            <article class="plan">
+              <div>
+                <div class="plan__head">
+                  <h3 class="plan__name">Quick Ad</h3>
+                </div>
+                <span class="meta">15 seconds</span>
+              </div>
+              <div>
+                <div class="plan__price display">$450</div>
+                <p class="plan__desc">
+                  Great for ads and short micro-explainers.
+                </p>
+              </div>
+              <ul class="plan__features">
+                <li>Script &amp; storyboard</li>
+                <li>Basic motion design</li>
+                <li>Sound design</li>
+                <li>1 revision</li>
+                <li>Delivery in ±1 week</li>
+              </ul>
+              <a
+                class="btn btn--outline"
+                href="#contact"
+                data-package="Quick Ad · 15 seconds"
+                >Choose package</a
+              >
+            </article>
+            <article class="plan plan--popular">
+              <div>
+                <div class="plan__head">
+                  <h3 class="plan__name">Promo Video</h3>
+                  <span class="plan__badge">POPULAR</span>
+                </div>
+                <span class="meta">30 seconds</span>
+              </div>
+              <div>
+                <div class="plan__price display">$1,000</div>
+                <p class="plan__desc">The best fit for product demos.</p>
+              </div>
+              <ul class="plan__features">
+                <li>Script &amp; storyboard</li>
+                <li>Motion design premium</li>
+                <li>Sound design &amp; music</li>
+                <li>3 revisions</li>
+                <li>Delivery in ±2 weeks</li>
+              </ul>
+              <a
+                class="btn btn--primary"
+                href="#contact"
+                data-package="Promo Video · 30 seconds"
+                >Choose package</a
+              >
+            </article>
+            <article class="plan">
+              <div>
+                <div class="plan__head">
+                  <h3 class="plan__name">Full Explainer</h3>
+                </div>
+                <span class="meta">60 seconds</span>
+              </div>
+              <div>
+                <div class="plan__price display">$1,600</div>
+                <p class="plan__desc">
+                  Full production for explaining your product.
+                </p>
+              </div>
+              <ul class="plan__features">
+                <li>Script &amp; storyboard</li>
+                <li>Advanced motion design</li>
+                <li>Sound design &amp; music</li>
+                <li>5 revisions</li>
+                <li>Delivery in ±3 weeks</li>
+              </ul>
+              <a
+                class="btn btn--outline"
+                href="#contact"
+                data-package="Full Explainer · 60 seconds"
+                >Choose package</a
+              >
+            </article>
+          </div>
+        </section>
+        <section class="container section about" id="about">
+          <div class="about__photo">
+            <img
+              class="about__avatar"
+              src="images/foto-profil.jpeg"
+              alt="Fikri Arif"
+              width="200"
+              height="240"
+              loading="lazy"
+            />
+          </div>
+          <div class="about__content">
+            <span class="eyebrow eyebrow--flush">ABOUT</span>
+            <h2>Fikri Arif</h2>
+            <span class="meta">Motion designer · Kuningan, Indonesia</span>
+            <p class="lead">
+              I’m a motion designer crafting clean UI animations, SaaS
+              explainers, and short-form motion ads that make product value
+              immediately clear. Working primarily across Figma, After Effects,
+              and Illustrator, I turn static screens and complex features into
+              smooth, punchy visuals with tight pacing and sound design.
+            </p>
+          </div>
+        </section>
+        <section class="container section split" id="faq">
+          <div class="split__intro split__intro--sticky">
+            <span class="eyebrow eyebrow--flush">FAQ</span>
+            <h2>Frequently asked questions.</h2>
+            <p class="lead">
+              Can’t find your answer? Ask through the form below.
+            </p>
+          </div>
+          <div>
+            <details class="faq-item">
+              <summary>
+                <span>How long does one video take?</span
+                ><svg
+                  aria-hidden="true"
+                  class="faq-item__icon"
+                  fill="none"
+                  height="20"
+                  stroke="#C6FF3D"
+                  stroke-width="2"
+                  viewBox="0 0 20 20"
+                  width="20"
+                >
+                  <path d="M10 3v14M3 10h14"></path>
+                </svg>
+              </summary>
+              <p class="faq-item__answer">
+                Usually 1–3 weeks—or even less than a week for shorter, simpler
+                videos. If you have a tight deadline, mention it in the form so
+                we can plan for it from the start.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>What should I prepare before we start?</span
+                ><svg
+                  aria-hidden="true"
+                  class="faq-item__icon"
+                  fill="none"
+                  height="20"
+                  stroke="#C6FF3D"
+                  stroke-width="2"
+                  viewBox="0 0 20 20"
+                  width="20"
+                >
+                  <path d="M10 3v14M3 10h14"></path>
+                </svg>
+              </summary>
+              <p class="faq-item__answer">
+                It doesn’t have to be complete. Ideally a logo, brand
+                guidelines, and screenshots or Figma files of your product. No
+                script or storyboard yet? I’ll help from the start.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>How many revisions are included?</span
+                ><svg
+                  aria-hidden="true"
+                  class="faq-item__icon"
+                  fill="none"
+                  height="20"
+                  stroke="#C6FF3D"
+                  stroke-width="2"
+                  viewBox="0 0 20 20"
+                  width="20"
+                >
+                  <path d="M10 3v14M3 10h14"></path>
+                </svg>
+              </summary>
+              <p class="faq-item__answer">
+                Revisions are included in the price: 1 for Quick Ad, 3 for Promo
+                Video, and 5 for Full Explainer.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>How does payment work?</span
+                ><svg
+                  aria-hidden="true"
+                  class="faq-item__icon"
+                  fill="none"
+                  height="20"
+                  stroke="#C6FF3D"
+                  stroke-width="2"
+                  viewBox="0 0 20 20"
+                  width="20"
+                >
+                  <path d="M10 3v14M3 10h14"></path>
+                </svg>
+              </summary>
+              <p class="faq-item__answer">
+                We’ll agree on the details over chat before the project starts.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>What files will I receive?</span
+                ><svg
+                  aria-hidden="true"
+                  class="faq-item__icon"
+                  fill="none"
+                  height="20"
+                  stroke="#C6FF3D"
+                  stroke-width="2"
+                  viewBox="0 0 20 20"
+                  width="20"
+                >
+                  <path d="M10 3v14M3 10h14"></path>
+                </svg>
+              </summary>
+              <p class="faq-item__answer">
+                Final MP4 files in every ratio you need, such as 16:9, 1:1, and
+                9:16.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>Are sound design and voiceover included?</span
+                ><svg
+                  aria-hidden="true"
+                  class="faq-item__icon"
+                  fill="none"
+                  height="20"
+                  stroke="#C6FF3D"
+                  stroke-width="2"
+                  viewBox="0 0 20 20"
+                  width="20"
+                >
+                  <path d="M10 3v14M3 10h14"></path>
+                </svg>
+              </summary>
+              <p class="faq-item__answer">
+                Sound design and music are included.
+              </p>
+            </details>
+          </div>
+        </section>
+        <section class="container section" id="contact">
+          <div class="contact glass-panel">
+            <div class="contact__intro">
+              <span class="eyebrow eyebrow--flush">START A PROJECT</span>
+              <h2>Tell me what you’re building.</h2>
+              <p class="lead">
+                Fill in the basics and we’ll figure out the best next step
+                together.
+              </p>
+              <ol class="contact__steps">
+                <li class="contact__step">
+                  <span class="contact__step-num">1</span>I reply within 24
+                  hours
+                </li>
+                <li class="contact__step">
+                  <span class="contact__step-num">2</span>We align on direction
+                  over WhatsApp
+                </li>
+                <li class="contact__step">
+                  <span class="contact__step-num">3</span>A clear proposal,
+                  timeline, and price
+                </li>
+              </ol>
+              <span class="meta contact__email"
+                >Or email me directly: [email@domain.com]</span
+              >
+            </div>
+            <form class="form" id="brief">
+              <div class="form__grid">
+                <div>
+                  <label class="form__label" for="name">Name</label
+                  ><input
+                    class="form__input"
+                    id="name"
+                    name="name"
+                    type="text"
+                    placeholder="Full name"
+                    required
+                  />
+                </div>
+                <div>
+                  <label class="form__label" for="email">Work email</label
+                  ><input
+                    class="form__input"
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="name@company.com"
+                  />
+                </div>
+                <div>
+                  <label class="form__label" for="company"
+                    >Company / product</label
+                  ><input
+                    class="form__input"
+                    id="company"
+                    name="company"
+                    type="text"
+                    placeholder="Your product name"
+                  />
+                </div>
+                <div>
+                  <label class="form__label" for="deadline"
+                    >Target deadline</label
+                  ><input
+                    class="form__input"
+                    id="deadline"
+                    name="deadline"
+                    type="date"
+                  />
+                </div>
+                <fieldset class="form__full form__fieldset">
+                  <legend class="form__label">Project type</legend>
+                  <div class="chips">
+                    <input
+                      class="chip__input"
+                      id="type-0"
+                      name="projectType"
+                      type="radio"
+                      value="SaaS Explainer"
+                      checked
+                    /><label class="chip" for="type-0">SaaS Explainer</label>
+                    <input
+                      class="chip__input"
+                      id="type-1"
+                      name="projectType"
+                      type="radio"
+                      value="UI Motion"
+                    /><label class="chip" for="type-1">UI Motion</label>
+                    <input
+                      class="chip__input"
+                      id="type-2"
+                      name="projectType"
+                      type="radio"
+                      value="Product Launch"
+                    /><label class="chip" for="type-2">Product Launch</label>
+                    <input
+                      class="chip__input"
+                      id="type-3"
+                      name="projectType"
+                      type="radio"
+                      value="Motion Ads"
+                    /><label class="chip" for="type-3">Motion Ads</label>
+                    <input
+                      class="chip__input"
+                      id="type-4"
+                      name="projectType"
+                      type="radio"
+                      value="Other"
+                    /><label class="chip" for="type-4">Other</label>
+                  </div>
+                </fieldset>
+                <div class="form__full">
+                  <label class="form__label" for="package">Package</label>
+                  <div class="form__select-wrap">
+                    <select
+                      class="form__input form__select"
+                      id="package"
+                      name="package"
+                    >
+                      <option value="">Choose package</option>
+                      <option>Quick Ad · 15 seconds</option>
+                      <option>Promo Video · 30 seconds</option>
+                      <option>Full Explainer · 60 seconds</option>
+                      <option>Custom</option>
+                    </select>
+                    <svg
+                      aria-hidden="true"
+                      class="form__select-icon"
+                      fill="none"
+                      height="16"
+                      stroke="#C6FF3D"
+                      stroke-width="2"
+                      viewBox="0 0 16 16"
+                      width="16"
+                    >
+                      <path d="M3 6l5 5 5-5"></path>
+                    </svg>
+                  </div>
+                </div>
+                <fieldset class="form__full form__fieldset">
+                  <legend class="form__label">
+                    Materials you already have
+                    <span class="form__hint">(select all that apply)</span>
+                  </legend>
+                  <div class="chips">
+                    <input
+                      class="chip__input"
+                      id="material-0"
+                      name="materials"
+                      type="checkbox"
+                      value="Script"
+                    /><label class="chip" for="material-0">Script</label>
+                    <input
+                      class="chip__input"
+                      id="material-1"
+                      name="materials"
+                      type="checkbox"
+                      value="Voiceover"
+                    /><label class="chip" for="material-1">Voiceover</label>
+                    <input
+                      class="chip__input"
+                      id="material-2"
+                      name="materials"
+                      type="checkbox"
+                      value="Storyboard"
+                    /><label class="chip" for="material-2">Storyboard</label>
+                    <input
+                      class="chip__input"
+                      id="material-3"
+                      name="materials"
+                      type="checkbox"
+                      value="Brand guidelines"
+                    /><label class="chip" for="material-3"
+                      >Brand guidelines</label
+                    >
+                    <input
+                      class="chip__input"
+                      id="material-4"
+                      name="materials"
+                      type="checkbox"
+                      value="Logo"
+                    /><label class="chip" for="material-4">Logo</label>
+                    <input
+                      class="chip__input"
+                      id="material-5"
+                      name="materials"
+                      type="checkbox"
+                      value="Figma files"
+                    /><label class="chip" for="material-5">Figma files</label>
+                    <input
+                      class="chip__input"
+                      id="material-6"
+                      name="materials"
+                      type="checkbox"
+                      value="Product UI screenshots"
+                    /><label class="chip" for="material-6"
+                      >Product UI screenshots</label
+                    >
+                    <input
+                      class="chip__input"
+                      id="material-7"
+                      name="materials"
+                      type="checkbox"
+                      value="References / inspiration"
+                    /><label class="chip" for="material-7"
+                      >References / inspiration</label
+                    >
+                    <input
+                      class="chip__input"
+                      id="material-8"
+                      name="materials"
+                      type="checkbox"
+                      value="Nothing yet"
+                      data-exclusive
+                    /><label class="chip" for="material-8">Nothing yet</label>
+                  </div>
+                </fieldset>
+                <div class="form__full">
+                  <label class="form__label" for="summary"
+                    >Project summary</label
+                  ><textarea
+                    class="form__input"
+                    id="summary"
+                    name="summary"
+                    placeholder="What do you want to launch or explain?"
+                    required
+                  ></textarea>
+                </div>
+                <div class="form__full">
+                  <label class="form__label" for="reference"
+                    >Reference link (optional)</label
+                  ><input
+                    class="form__input"
+                    id="reference"
+                    name="reference"
+                    type="url"
+                    placeholder="https://"
+                  />
+                </div>
+              </div>
+              <button class="btn btn--primary form__submit" type="submit">
+                <span>Continue on WhatsApp</span
+                ><svg
+                  aria-hidden="true"
+                  fill="none"
+                  height="20"
+                  stroke="#0C0C10"
+                  stroke-width="2"
+                  viewBox="0 0 24 24"
+                  width="20"
+                >
+                  <path d="M4 20l1.5-4.5A8 8 0 1 1 8.5 18.5z"></path>
+                </svg>
+              </button>
+              <span class="meta form__note"
+                >WhatsApp will open with your details filled in. You can check
+                them before sending.</span
+              >
+            </form>
+          </div>
+        </section>
+      </main>
+      <footer class="container footer">
+        <span class="meta">© 2026 arflow.co</span>
+        <div class="footer__links">
+          <a class="pill" href="#contact">Instagram</a
+          ><a class="pill" href="#contact">TikTok</a
+          ><a class="pill" href="mailto:email@domain.com" data-email-link
+            >Email</a
+          >
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
